@@ -1,7 +1,17 @@
 
+---
+layout: post
+title: "THE HEARTBEAT GLOW"
+subtitle: "Glow up heartbeat"
+gh-repo: Wiz1702/Wiz1702.github.io
+gh-badge: [star, fork, follow]
+tags: [Arduino, Embroidery]
+comments: true
+author: Wisdom Akanwe
+---
 ## Blue Heart
 
-The Blue Heart is the third piece in my collection, *A Heart That Glows, Beats and Sings*. It uses a LilyTiny to control an LED, with a slide switch to turn the circuit on and off.
+The Blue Heart is the third piece in my collection, *A Heart That Glows and Beats *. It uses a LilyTiny to control an LED, with a slide switch to turn the circuit on and off.
 
 This is the piece that underwent the most transformation. It was supposed to initially have a buzzer that sings. However, it metamorphosized into a heartbeat-pattern light glow.
 
@@ -46,7 +56,6 @@ The switch opens the power connection, and the LED remains off.
 **Switch On**
 
 The switch completes the power connection, allowing LilyTiny to run the LED’s pattern.(I am still working on it)
-
 
 
 ## Embroidery
