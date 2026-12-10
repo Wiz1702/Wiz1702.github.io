@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "THE HEARTBEAT GLOW"
@@ -9,6 +8,7 @@ tags: [Arduino, Embroidery]
 comments: true
 author: Wisdom Akanwe
 ---
+
 ## Blue Heart
 
 The Blue Heart is the third piece in my collection, *A Heart That Glows and Beats *. It uses a LilyTiny to control an LED, with a slide switch to turn the circuit on and off.
