@@ -1,3 +1,4 @@
+---
 layout: post
 title: "THE BEATING HEART"
 subtitle: "You are my heartthrob"
@@ -6,6 +7,8 @@ gh-badge: [star, fork, follow]
 tags: [Arduino, Embroidery]
 comments: true
 author: Wisdom Akanwe
+---
+
 
 ## Beating Heart
 The Beating Heart is the second piece in my collection, *A Heart That Glows, Beats and Sings*. It uses a vibration motor to create a repeating double-beat pattern that can be felt through the fabric.
