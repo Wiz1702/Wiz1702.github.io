@@ -37,22 +37,22 @@ Before making the permanent connections, I used alligator clips to test the moto
 
 **Connected**
 
-The intended behavior is for the motor to follow the Arduino’s repeating double-beat pattern when both snap pairs are connected.
+The intended behavior is for the motor to follow the Arduino’s repeating double-beat pattern when both snap pairs are connected. I connected it at the same time I was doing the glowing light since they work together.
 
-![Beating Heart connected to the Glowing Heart through both snap pairs](/assets/img/beating-heart-connected.png)
+![Beating Heart connected to the Glowing Heart through both snap pairs](/assets/img/alligator_lips.jpeg)
 
 **Disconnected**
 
 Opening the snaps breaks the motor circuit and stops the vibration.
 
-![Beating Heart detached with its snap connections visible](/assets/img/beating-heart-disconnected.png)
 
-Because vibration is difficult to show in a still photograph, a short demonstration video will help show the heartbeat pattern.
+
+Because vibration is difficult to show in a still photograph, I will show it in class and on Demo day.
 
 ## Embroidery
 
 I embroidered a heartbeat line across the front using backstitch. Around the edge, I used green running stitch with groups of three angled straight stitches. These details connect the appearance of the piece to its movement.
-
+![Beating Heart Piece](/assets/img/piece_2.jpeg)
 ## Two Tips to My Past Self
 
 1. **Test the complete connection before sewing.** Check the motor, program, and snaps together with alligator clips so wiring problems are easier to locate.
@@ -62,4 +62,4 @@ I embroidered a heartbeat line across the front using backstitch. Around the edg
 
 - Professor Iris Howley’s COMP 103 class examples and project instructions.
 - SparkFun’s *LilyPad Vibe Board Hookup Guide* for information about motor connections and control. [LilyPad Vibe Board Hookup Guide](https://learn.sparkfun.com/tutorials/lilypad-vibe-board-hookup-guide)
-- OpenAI’s ChatGPT for assistance with prototype drawings, Arduino code, and drafting this post.
+
