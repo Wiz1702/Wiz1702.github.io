@@ -31,7 +31,7 @@ My revised prototype shows the motor’s positive and negative connections runni
 
 Before making the permanent connections, I used alligator clips to test the motor and its programmed heartbeat pattern.
 
-![Working Beating Heart alligator-clip prototype](/assets/img/beating-heart-alligator.png)
+![Beating Heart connected to the Glowing Heart through both snap pairs](/assets/img/alligator_clips.jpeg)
 
 ## Two Working States
 
@@ -39,7 +39,7 @@ Before making the permanent connections, I used alligator clips to test the moto
 
 The intended behavior is for the motor to follow the Arduino’s repeating double-beat pattern when both snap pairs are connected. I connected it at the same time I was doing the glowing light since they work together.
 
-![Beating Heart connected to the Glowing Heart through both snap pairs](/assets/img/alligator_clips.jpeg)
+
 
 **Disconnected**
 
