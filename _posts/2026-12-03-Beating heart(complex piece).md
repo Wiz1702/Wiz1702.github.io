@@ -39,7 +39,7 @@ Before making the permanent connections, I used alligator clips to test the moto
 
 The intended behavior is for the motor to follow the Arduino’s repeating double-beat pattern when both snap pairs are connected. I connected it at the same time I was doing the glowing light since they work together.
 
-![Beating Heart connected to the Glowing Heart through both snap pairs](/assets/img/alligator_lips.jpeg)
+![Beating Heart connected to the Glowing Heart through both snap pairs](/assets/img/alligator_clips.jpeg)
 
 **Disconnected**
 
@@ -52,7 +52,7 @@ Because vibration is difficult to show in a still photograph, I will show it in 
 ## Embroidery
 
 I embroidered a heartbeat line across the front using backstitch. Around the edge, I used green running stitch with groups of three angled straight stitches. These details connect the appearance of the piece to its movement.
-![Beating Heart Piece](/assets/img/piece_2.jpeg)
+![Beating Heart Piece](/assets/img/piece_2.png)
 ## Two Tips to My Past Self
 
 1. **Test the complete connection before sewing.** Check the motor, program, and snaps together with alligator clips so wiring problems are easier to locate.
