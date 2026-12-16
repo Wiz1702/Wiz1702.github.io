@@ -1,7 +1,7 @@
 ---
 layout: post
-title: PROJECT COLLECTION
-subtitle: Final Project taking Shape
+title: A Heart That Glows and Beats
+subtitle: My Completed Project Collection
 gh-repo: Wiz1702/Wiz1702.github.io
 gh-badge: [star, fork, follow]
 tags: [Me,Self]
@@ -10,25 +10,23 @@ mathjax: true
 author: Wisdom Akanwe
 ---
 
-# A Heart You Can Feel
+# A Heart That Glows and Beats
 
-### A heart that glows and beats 
-
-For my final project, I want to make three soft fabric hearts that respond through light, vibration, and sound. I like the idea of taking a familiar shape and giving each version a different way to interact with someone.
+For my final project, I created three soft fabric hearts that respond through light and vibration. I combined embroidery and electronics to give each heart its own way of expressing connection and emotion.
 
 **Glowing Heart**
 
-The first heart will have LEDs that respond to a light sensor. When the surroundings get darker, the heart will light up. I plan to place the LEDs around the heart and use embroidery to decorate its surface.
+The first heart uses a light sensor to control four LEDs. When the room gets dark, the LEDs turn on. I decorated the felt with embroidery and sewed the electronic connections using conductive thread.
 
 **Beating Heart**
 
-The second heart will use a Vibe Board to produce a “lub-dub” vibration resembling a heartbeat. A homemade switch inside the heart will activate the vibration when squeezed, making the heartbeat something you can feel.
+The second heart uses a Vibe Board to produce a “lub-dub” vibration resembling a heartbeat. Two snap pairs connect it to the Arduino on the Glowing Heart. It stays still on its own and begins to beat when the two hearts are connected, making the heartbeat something you can feel.
 
-**Singing Heart**
+**Blue Heart**
 
-The third heart will use a buzzer to play a tune when its switch is turned on. This adds sound to the collection and gives the heart another way to express itself.
+The third heart uses a LilyTiny microcontroller to make an LED glow in a heartbeat pattern. A slide switch turns it on and off. This heart operates independently and completes the collection through light and embroidery.
 
-I will use felt, stuffing, decorative thread, and conductive thread to build the hearts and sew their electronic connections. My goal is to bring together what I have learned about sewing, sensors, and Arduino programming to create a heart that glows, beats and sings.
+I used felt, stuffing, decorative thread, and conductive thread to build the hearts. The finished collection brings together what I learned about sewing, sensors, and Arduino programming.
 
 ## The Story Behind the Three Hearts
 
