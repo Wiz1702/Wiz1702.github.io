@@ -12,7 +12,7 @@ author: Wisdom Akanwe
 
 # A Heart You Can Feel
 
-### A heart that glows, beats and sings
+### A heart that glows and beats 
 
 For my final project, I want to make three soft fabric hearts that respond through light, vibration, and sound. I like the idea of taking a familiar shape and giving each version a different way to interact with someone.
 
