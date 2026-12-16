@@ -30,6 +30,18 @@ The third heart will use a buzzer to play a tune when its switch is turned on. T
 
 I will use felt, stuffing, decorative thread, and conductive thread to build the hearts and sew their electronic connections. My goal is to bring together what I have learned about sewing, sensors, and Arduino programming to create a heart that glows, beats and sings.
 
+## The Story Behind the Three Hearts
+
+As my project developed, the three hearts became a story about how our actions affect people directly and indirectly. The third piece changed from a Singing Heart into a Blue Heart that glows in a heartbeat pattern, giving the collection its final form: *A Heart That Glows and Beats*.
+
+**The Glowing Heart** lights up when the room is dark. Its glow represents kindness, peace, happiness, and joy—the values we can bring into a dark world.
+
+**The Beating Heart** stays still on its own. For me, that stillness represents loneliness, depression, and disconnection. When I connect it to the Glowing Heart, its Vibe Board begins to vibrate in a heartbeat pattern, bringing it to life. This connection symbolizes the Glowing Heart sharing its kindness, peace, happiness, and joy with another heart.
+
+**The Blue Heart** glows in a heartbeat pattern using its own microcontroller. Although it operates separately, it represents someone indirectly touched by the connection between the first two hearts. The kindness they share has an effect beyond the two of them.
+
+Together, these pieces express the message I want people to take away: **whatever we do has an impact on others, directly and indirectly. The kindness we share with one person can reach further than we realize.**
+
 *The proposal concept image was created with assistance from OpenAI’s ChatGPT image-generation tool.*
 
 ![Concept Image](/assets/img/3hearts.png)
