@@ -42,11 +42,4 @@ As my project developed, the three hearts became a story about how our actions a
 
 Together, these pieces express the message I want people to take away: **whatever we do has an impact on others, directly and indirectly. The kindness we share with one person can reach further than we realize.**
 
-*The proposal concept image was created with assistance from OpenAI’s ChatGPT image-generation tool.*
-
-![Concept Image](/assets/img/3hearts.png)
-
-![Connections](/assets/img/connections.png)
-
-
 
