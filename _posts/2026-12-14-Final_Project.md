@@ -14,15 +14,15 @@ author: Wisdom Akanwe
 
 For my final project, I created three soft fabric hearts that respond through light and vibration. I combined embroidery and electronics to give each heart its own way of expressing connection and emotion.
 
-**Glowing Heart**
+**[Glowing Heart]({% link _posts/2026-11-17-Glowing_Heart.md %})**
 
 The first heart uses a light sensor to control four LEDs. When the room gets dark, the LEDs turn on. I decorated the felt with embroidery and sewed the electronic connections using conductive thread.
 
-**Beating Heart**
+**[Beating Heart]({% link _posts/2026-12-03-Beating heart(complex piece).md %})**
 
 The second heart uses a Vibe Board to produce a “lub-dub” vibration resembling a heartbeat. Two snap pairs connect it to the Arduino on the Glowing Heart. It stays still on its own and begins to beat when the two hearts are connected, making the heartbeat something you can feel.
 
-**Blue Heart**
+**[Blue Heart]({% link _posts/2026-12-04-Last_piece.md %})**
 
 The third heart uses a LilyTiny microcontroller to make an LED glow in a heartbeat pattern. A slide switch turns it on and off. This heart operates independently and completes the collection through light and embroidery.
 
