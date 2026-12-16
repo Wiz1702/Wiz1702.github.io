@@ -32,7 +32,7 @@ I used felt, stuffing, decorative thread, and conductive thread to build the hea
 
 As my project developed, the three hearts became a story about how our actions affect people directly and indirectly. The third piece changed from a Singing Heart into a Blue Heart that glows in a heartbeat pattern, giving the collection its final form: *A Heart That Glows and Beats*.
 
-**The Glowing Heart** lights up when the room is dark. Its glow represents kindness, peace, happiness, and joy—the values we can bring into a dark world.
+**The Glowing Heart** lights up when the room is dark. Its glow represents kindness, peace, happiness, and joy; the values we can bring into a dark world.
 
 **The Beating Heart** stays still on its own. For me, that stillness represents loneliness, depression, and disconnection. When I connect it to the Glowing Heart, its Vibe Board begins to vibrate in a heartbeat pattern, bringing it to life. This connection symbolizes the Glowing Heart sharing its kindness, peace, happiness, and joy with another heart.
 
@@ -44,4 +44,4 @@ Together, these pieces express the message I want people to take away: **whateve
 
 [![A Heart That Glows and Beats project collection, showing the three finished hearts and their paper prototypes](/assets/img/heart-project-collection.jpg)](/assets/img/heart-project-collection.jpg)
 
-*Click the image to view the full-size project handout.*
+*Click the image to see the full image*
