@@ -42,4 +42,8 @@ As my project developed, the three hearts became a story about how our actions a
 
 Together, these pieces express the message I want people to take away: **whatever we do has an impact on others, directly and indirectly. The kindness we share with one person can reach further than we realize.**
 
+## Project Collection Handout
 
+[![A Heart That Glows and Beats project collection, showing the three finished hearts and their paper prototypes](/assets/img/heart-project-collection.jpg)](/assets/img/heart-project-collection.jpg)
+
+*Click the image to view the full-size project handout.*
