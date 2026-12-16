@@ -45,3 +45,9 @@ Together, these pieces express the message I want people to take away: **whateve
 [![A Heart That Glows and Beats project collection, showing the three finished hearts and their paper prototypes](/assets/img/heart-project-collection.jpg)](/assets/img/heart-project-collection.jpg)
 
 *Click the image to see the full image*
+
+## My Takeaways from the Class
+
+My main takeaway from this class is that sewing, electronics, and coding do not need to exist independently. We can bring them together to create something wonderful, just as I did with *A Heart That Glows and Beats*.
+
+I also learned that there is always room to learn something new. In this class, I learned how to sew and how to code in a new programming language. Creating these hearts gave me a chance to put those new skills together and see what I could make.
